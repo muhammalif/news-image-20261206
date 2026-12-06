@@ -1,6 +1,5 @@
 // Copy the entry image to the grader's output directory.
-import { copyFileSync, mkdirSync } from 'node:fs';
-import { closeSync, fstatSync, openSync, readSync } from 'node:fs';
+import { closeSync, copyFileSync, fstatSync, mkdirSync, openSync, readSync } from 'node:fs';
 import { join } from 'node:path';
 
 const image = new URL('./entry.png', import.meta.url);
